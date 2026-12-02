@@ -3,6 +3,6 @@
 "name": "fires",
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
 "features": [
-{ "type": "Feature", "properties": { "acq_datetime": "2026-12-01T08:09Z", "satellite": "N20", "instrument": "VIIRS", "confidence": "n", "frp": "8.18", "daynight": "D" }, "geometry": { "type": "Point", "coordinates": [ 75.86741, 30.3556 ] } }
+
 ]
 }
